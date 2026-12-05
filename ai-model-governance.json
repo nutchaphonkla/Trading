@@ -1108,9 +1108,9 @@
   "schemaVersion": "KAGE_AI_V42",
   "expectedFeatureSchemaHash": "c3372751b985cd6c32d06e0f",
   "expectedLabelSchemaHash": "dd88c080f7855fdab25a56f0",
-  "updatedAt": "2026-12-05T14:35:26.246Z",
-  "action": "PROMOTE_CHALLENGER",
-  "reason": "Champion age >12h and challenger is non-inferior (79.1 vs 80.5)",
+  "updatedAt": "2026-12-05T22:26:04.285Z",
+  "action": "KEEP_CHAMPION",
+  "reason": "Champion remains stronger or challenger not proven",
   "champion": {
     "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:f71c05bf14900957a95634a9",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
@@ -1133,24 +1133,24 @@
     "guard": "TRUSTED"
   },
   "challenger": {
-    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:f71c05bf14900957a95634a9",
+    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:b59bf633e3791cea6f857d9c",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
-    "sourceFingerprint": "f71c05bf14900957a95634a9",
-    "dataWatermark": 1796481240000,
-    "generatedAt": "2026-12-05T14:35:26.040Z",
-    "trainedThrough": "2026-12-05T14:15:00.000Z",
+    "sourceFingerprint": "b59bf633e3791cea6f857d9c",
+    "dataWatermark": 1796509500000,
+    "generatedAt": "2026-12-05T22:26:04.042Z",
+    "trainedThrough": "2026-12-05T22:00:00.000Z",
     "ready": true,
     "status": "READY",
     "schemaCompatible": true,
     "compatibilityReasons": [],
-    "score": 79.09,
-    "health": 81.3,
-    "samples": 11407,
-    "brier": 0.2331,
-    "calibration": 3.37,
+    "score": 76.24,
+    "health": 77.5,
+    "samples": 11438,
+    "brier": 0.233,
+    "calibration": 3.41,
     "coverage": 100,
     "drift": 0.2,
-    "uncertainty": 18.67,
+    "uncertainty": 29.22,
     "guard": "TRUSTED"
   },
   "previous": {
@@ -1189,7 +1189,7 @@
     "fillCount": 0
   },
   "decision": {
-    "promoted": true,
+    "promoted": false,
     "rolledBack": false,
     "candidateQualified": true,
     "candidateCompatibility": {
@@ -1198,7 +1198,7 @@
     },
     "championDeployable": true,
     "materiallyBetter": false,
-    "freshNonInferior": true,
+    "freshNonInferior": false,
     "schemaMigration": false,
     "sourceMigration": false,
     "identicalEvidence": false
