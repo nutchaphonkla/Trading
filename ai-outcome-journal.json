@@ -1,8 +1,8 @@
 {
   "version": "V43.0",
   "engine": "KAGE-PENDING-ENTRY-JOURNAL-V43-FORWARD-ONLY-AUTOML",
-  "updatedAt": "2026-12-15T21:58:53.314Z",
-  "sourceFingerprint": "a2709ba4",
+  "updatedAt": "2026-12-16T09:56:11.758Z",
+  "sourceFingerprint": "cb21da65",
   "entries": [
     {
       "id": "ONEMONTH-GOVERNED-CHALLENGER-V42:5c7413d5be195f5bb2f7e20f:M15:1786308300000:BUY|TREND|NEW_YORK|MID|RANGE",
@@ -41261,6 +41261,65 @@
       "structure": "BULL",
       "entry": 3705.60103,
       "atr": 6.724021750120875,
+      "probability": 41.1,
+      "lowerBound": 34.64,
+      "upperBound": 47.88,
+      "trustState": "TRUSTED",
+      "modelHealth": 82.9,
+      "feedSource": "TWELVE_DATA",
+      "status": "COMPLETE",
+      "horizons": {
+        "M15": {
+          "resolved": true,
+          "resolvedAt": "2026-12-15T22:15:00.000Z",
+          "close": 3694.59879,
+          "returnR": -1.6363,
+          "correct": false,
+          "mfeR": 0,
+          "maeR": 1.6659,
+          "entryQuality": "POOR_ENTRY",
+          "decisionObservedAt": "2026-12-15T21:58:30.030Z"
+        },
+        "M30": {
+          "resolved": true,
+          "resolvedAt": "2026-12-15T22:30:00.000Z",
+          "close": 3693.25128,
+          "returnR": -1.8367,
+          "correct": false,
+          "mfeR": 0,
+          "maeR": 1.9094,
+          "entryQuality": "POOR_ENTRY",
+          "decisionObservedAt": "2026-12-15T21:58:30.030Z"
+        },
+        "M60": {
+          "resolved": true,
+          "resolvedAt": "2026-12-15T23:00:00.000Z",
+          "close": 3699.76674,
+          "returnR": -0.8677,
+          "correct": false,
+          "mfeR": 0.1554,
+          "maeR": 1.9094,
+          "entryQuality": "POOR_ENTRY",
+          "decisionObservedAt": "2026-12-15T21:58:30.030Z"
+        }
+      }
+    },
+    {
+      "id": "ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b:M15:1797413400000:BUY|TRANSITION|ASIA|MID|BULL",
+      "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b",
+      "modelEngine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
+      "modelFingerprint": "92a97d0221b8b7af4c30c10b",
+      "modelRole": "CHAMPION",
+      "createdAt": "2026-12-16T09:55:42.977Z",
+      "ts": 1797413400000,
+      "sourceFingerprint": "cb21da65",
+      "sourceTf": "M15",
+      "direction": "BUY",
+      "regime": "TRANSITION",
+      "session": "ASIA",
+      "structure": "BULL",
+      "entry": 3660.71354,
+      "atr": 7.654978948050277,
       "probability": 41.1,
       "lowerBound": 34.64,
       "upperBound": 47.88,
@@ -122994,13 +123053,54 @@
       "createdAt": "2026-12-15T21:58:30.033Z",
       "ts": 1797370200000,
       "atr": 6.724021750120875,
-      "status": "WAIT_FILL",
-      "filledAt": null,
-      "filledTs": null,
-      "horizons": {},
+      "status": "COMPLETE",
+      "filledAt": "2026-12-15T23:00:00.000Z",
+      "filledTs": 1797375600000,
+      "horizons": {
+        "M15": {
+          "resolved": true,
+          "resolvedAt": "2026-12-15T23:15:00.000Z",
+          "close": 3696.63427,
+          "returnR": -1.2335,
+          "correct": false,
+          "mfeR": 0.2554,
+          "maeR": 1.5862,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": true,
+          "tp1Hit": false,
+          "tp2Hit": false
+        },
+        "M30": {
+          "resolved": true,
+          "resolvedAt": "2026-12-15T23:30:00.000Z",
+          "close": 3698.00422,
+          "returnR": -1.0298,
+          "correct": false,
+          "mfeR": 0.2554,
+          "maeR": 1.5862,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": true,
+          "tp1Hit": false,
+          "tp2Hit": false
+        },
+        "M60": {
+          "resolved": true,
+          "resolvedAt": "2026-12-16T00:00:00.000Z",
+          "close": 3686.53369,
+          "returnR": -2.7357,
+          "correct": false,
+          "mfeR": 0.2554,
+          "maeR": 2.781,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": true,
+          "tp1Hit": false,
+          "tp2Hit": false
+        }
+      },
       "maxWaitBars": 64,
       "feedSource": "TWELVE_DATA",
-      "observedAt": "2026-12-15T21:58:30.033Z"
+      "observedAt": "2026-12-15T21:58:30.033Z",
+      "fillIndex": 11468
     },
     {
       "type": "BUY STOP",
@@ -123029,29 +123129,85 @@
       "maxWaitBars": 64,
       "feedSource": "TWELVE_DATA",
       "observedAt": "2026-12-15T21:58:30.033Z"
+    },
+    {
+      "type": "BUY LIMIT",
+      "direction": "BUY",
+      "kind": "LIMIT",
+      "entry": 3659.9480421051953,
+      "entryLow": 3659.4121935788316,
+      "entryHigh": 3660.483890631559,
+      "sl": 3653.211660630911,
+      "tp1": 3671.0630715377647,
+      "tp2": 3675.7785385697634,
+      "rr": 1.65,
+      "score": 76,
+      "anchor": "EMA21 RETEST",
+      "id": "PLAN:ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b:M15:1797413400000:BUY_LIMIT",
+      "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b",
+      "modelRole": "CHAMPION",
+      "sourceTf": "M15",
+      "createdAt": "2026-12-16T09:55:42.981Z",
+      "ts": 1797413400000,
+      "atr": 7.654978948050277,
+      "status": "WAIT_FILL",
+      "filledAt": null,
+      "filledTs": null,
+      "horizons": {},
+      "maxWaitBars": 64,
+      "feedSource": "TWELVE_DATA",
+      "observedAt": "2026-12-16T09:55:42.981Z"
+    },
+    {
+      "type": "BUY STOP",
+      "direction": "BUY",
+      "kind": "STOP",
+      "entry": 3694.8752083158442,
+      "entryLow": 3694.7221087368835,
+      "entryHigh": 3695.028307894805,
+      "sl": 3688.598125578443,
+      "tp1": 3704.290832421946,
+      "tp2": 3708.6847903381267,
+      "rr": 1.5,
+      "score": 72,
+      "anchor": "30-BAR BREAKOUT",
+      "id": "PLAN:ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b:M15:1797413400000:BUY_STOP",
+      "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b",
+      "modelRole": "CHAMPION",
+      "sourceTf": "M15",
+      "createdAt": "2026-12-16T09:55:42.981Z",
+      "ts": 1797413400000,
+      "atr": 7.654978948050277,
+      "status": "WAIT_FILL",
+      "filledAt": null,
+      "filledTs": null,
+      "horizons": {},
+      "maxWaitBars": 64,
+      "feedSource": "TWELVE_DATA",
+      "observedAt": "2026-12-16T09:55:42.981Z"
     }
   ],
   "summary": {
-    "total": 700,
-    "completed": 699,
+    "total": 701,
+    "completed": 700,
     "pending": 1,
-    "verified30m": 678,
+    "verified30m": 679,
     "trustedSignals": 337,
-    "falseSignals": 341,
-    "hitRate15": 48.92638036809816,
-    "hitRate30": 49.70501474926254,
-    "hitRate60": 49.70414201183432,
-    "avgR30": -0.012488200589970569,
-    "lastDecisionAt": "2026-12-15T21:58:30.030Z",
-    "updatedAt": "2026-12-15T21:58:53.315Z",
+    "falseSignals": 342,
+    "hitRate15": 48.85145482388974,
+    "hitRate30": 49.63181148748159,
+    "hitRate60": 49.630723781388475,
+    "avgR30": -0.015174815905743808,
+    "lastDecisionAt": "2026-12-16T09:55:42.977Z",
+    "updatedAt": "2026-12-16T09:56:11.759Z",
     "entryQuality": {
       "good": 165,
       "late": 113,
-      "poor": 344,
+      "poor": 345,
       "neutral": 77,
-      "goodRate": 23.605150214592275,
-      "avgMfeR30": 1.4272733905579391,
-      "avgMaeR30": 1.3886567954220308
+      "goodRate": 23.571428571428573,
+      "avgMfeR30": 1.4252344285714278,
+      "avgMaeR30": 1.3894007142857134
     },
     "sessionStats": {
       "NEW_YORK": {
@@ -123064,13 +123220,13 @@
         "poorEntries": 196
       },
       "ASIA": {
-        "samples": 149,
-        "hitRate": 51.67785234899329,
-        "falseSignals": 72,
-        "avgR": 0.034969127516778484,
-        "goodEntryRate": 26.174496644295303,
+        "samples": 150,
+        "hitRate": 51.333333333333336,
+        "falseSignals": 73,
+        "avgR": 0.02249133333333329,
+        "goodEntryRate": 26,
         "lateEntries": 19,
-        "poorEntries": 74
+        "poorEntries": 75
       },
       "LONDON": {
         "samples": 140,
@@ -123768,35 +123924,35 @@
         "poorEntries": 0
       },
       "ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b": {
-        "samples": 1,
-        "hitRate": 100,
-        "falseSignals": 0,
-        "avgR": 3.1228,
-        "goodEntryRate": 100,
+        "samples": 2,
+        "hitRate": 50,
+        "falseSignals": 1,
+        "avgR": 0.6430499999999999,
+        "goodEntryRate": 50,
         "lateEntries": 0,
-        "poorEntries": 0
+        "poorEntries": 1
       }
     }
   },
   "planSummary": {
-    "total": 1400,
-    "waiting": 2,
-    "filled": 1038,
+    "total": 1402,
+    "waiting": 3,
+    "filled": 1039,
     "expired": 360,
-    "completed": 1038,
-    "fillRate": 74.14285714285714,
-    "hitRate30": 49.64824120603015,
-    "avgR30": -0.024334673366834383,
-    "goodEntryRate": 14.773869346733669,
+    "completed": 1039,
+    "fillRate": 74.10841654778888,
+    "hitRate30": 49.59839357429719,
+    "avgR30": -0.025344176706827523,
+    "goodEntryRate": 14.759036144578314,
     "byType": {
       "BUY LIMIT": {
-        "samples": 166,
-        "hitRate": 53.01204819277108,
-        "falseSignals": 78,
-        "avgR": 0.6641969879518069,
-        "goodEntryRate": 21.08433734939759,
+        "samples": 167,
+        "hitRate": 52.69461077844311,
+        "falseSignals": 79,
+        "avgR": 0.6540532934131734,
+        "goodEntryRate": 20.95808383233533,
         "lateEntries": 38,
-        "poorEntries": 78
+        "poorEntries": 79
       },
       "BUY STOP": {
         "samples": 105,
@@ -123832,18 +123988,18 @@
     "marketOpenRequired": true,
     "maxObservationAgeMin": 45,
     "recordingAllowed": true,
-    "observationAgeMs": 833307
+    "observationAgeMs": 671751
   },
   "currentFeed": "TWELVE_DATA",
   "feedPlanStats": {
     "TWELVE_DATA": {
-      "samples": 968,
-      "hitRate": 50.3099173553719,
-      "falseSignals": 481,
-      "avgR": -0.021389566115702675,
-      "goodEntryRate": 14.979338842975206,
+      "samples": 969,
+      "hitRate": 50.25799793601651,
+      "falseSignals": 482,
+      "avgR": -0.022430237358101332,
+      "goodEntryRate": 14.963880288957688,
       "lateEntries": 266,
-      "poorEntries": 481
+      "poorEntries": 482
     },
     "MT5_FALLBACK": {
       "samples": 14,
@@ -123877,60 +124033,60 @@
     "byType": {}
   },
   "deployedSummary": {
-    "total": 2,
-    "completed": 1,
+    "total": 3,
+    "completed": 2,
     "pending": 1,
-    "verified30m": 1,
+    "verified30m": 2,
     "trustedSignals": 1,
-    "falseSignals": 0,
-    "hitRate15": 100,
-    "hitRate30": 100,
-    "hitRate60": 100,
-    "avgR30": 3.1228,
-    "lastDecisionAt": "2026-12-15T21:58:30.030Z",
-    "updatedAt": "2026-12-15T21:58:53.317Z",
+    "falseSignals": 1,
+    "hitRate15": 50,
+    "hitRate30": 50,
+    "hitRate60": 50,
+    "avgR30": 0.6430499999999999,
+    "lastDecisionAt": "2026-12-16T09:55:42.977Z",
+    "updatedAt": "2026-12-16T09:56:11.761Z",
     "entryQuality": {
       "good": 1,
       "late": 0,
-      "poor": 0,
+      "poor": 1,
       "neutral": 0,
-      "goodRate": 100,
-      "avgMfeR30": 3.2028,
-      "avgMaeR30": 0
+      "goodRate": 50,
+      "avgMfeR30": 1.6014,
+      "avgMaeR30": 0.9547
     },
     "sessionStats": {
       "ASIA": {
-        "samples": 1,
-        "hitRate": 100,
-        "falseSignals": 0,
-        "avgR": 3.1228,
-        "goodEntryRate": 100,
+        "samples": 2,
+        "hitRate": 50,
+        "falseSignals": 1,
+        "avgR": 0.6430499999999999,
+        "goodEntryRate": 50,
         "lateEntries": 0,
-        "poorEntries": 0
+        "poorEntries": 1
       }
     },
     "modelStats": {
       "ONEMONTH-GOVERNED-CHALLENGER-V42:92a97d0221b8b7af4c30c10b": {
-        "samples": 1,
-        "hitRate": 100,
-        "falseSignals": 0,
-        "avgR": 3.1228,
-        "goodEntryRate": 100,
+        "samples": 2,
+        "hitRate": 50,
+        "falseSignals": 1,
+        "avgR": 0.6430499999999999,
+        "goodEntryRate": 50,
         "lateEntries": 0,
-        "poorEntries": 0
+        "poorEntries": 1
       }
     }
   },
   "deployedPlanSummary": {
-    "total": 4,
-    "waiting": 2,
-    "filled": 1,
+    "total": 6,
+    "waiting": 3,
+    "filled": 2,
     "expired": 1,
-    "completed": 1,
-    "fillRate": 25,
-    "hitRate30": 100,
-    "avgR30": 1.5756,
-    "goodEntryRate": 100,
+    "completed": 2,
+    "fillRate": 33.333333333333336,
+    "hitRate30": 50,
+    "avgR30": 0.2728999999999999,
+    "goodEntryRate": 50,
     "byType": {
       "BUY STOP": {
         "samples": 1,
@@ -123940,6 +124096,15 @@
         "goodEntryRate": 100,
         "lateEntries": 0,
         "poorEntries": 0
+      },
+      "BUY LIMIT": {
+        "samples": 1,
+        "hitRate": 0,
+        "falseSignals": 1,
+        "avgR": -1.0298,
+        "goodEntryRate": 0,
+        "lateEntries": 0,
+        "poorEntries": 1
       }
     }
   }
