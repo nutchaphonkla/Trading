@@ -1,8 +1,8 @@
 {
   "version": "V43.0",
   "engine": "KAGE-PENDING-ENTRY-JOURNAL-V43-FORWARD-ONLY-AUTOML",
-  "updatedAt": "2026-12-21T15:55:35.577Z",
-  "sourceFingerprint": "a6bbbfb2",
+  "updatedAt": "2026-12-21T23:11:29.236Z",
+  "sourceFingerprint": "57d82e29",
   "entries": [
     {
       "id": "ONEMONTH-GOVERNED-CHALLENGER-V42:5c7413d5be195f5bb2f7e20f:M15:1786308300000:BUY|TREND|NEW_YORK|MID|RANGE",
@@ -42270,8 +42270,42 @@
       "trustState": "TRUSTED",
       "modelHealth": 84.2,
       "feedSource": "TWELVE_DATA",
-      "status": "PENDING",
-      "horizons": {}
+      "status": "COMPLETE",
+      "horizons": {
+        "M15": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T16:15:00.000Z",
+          "close": 3625.63325,
+          "returnR": 0.3376,
+          "correct": true,
+          "mfeR": 1.1254,
+          "maeR": 0,
+          "entryQuality": "GOOD_ENTRY",
+          "decisionObservedAt": "2026-12-21T15:55:03.871Z"
+        },
+        "M30": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T16:30:00.000Z",
+          "close": 3625.64982,
+          "returnR": 0.3398,
+          "correct": true,
+          "mfeR": 1.1254,
+          "maeR": 0,
+          "entryQuality": "GOOD_ENTRY",
+          "decisionObservedAt": "2026-12-21T15:55:03.871Z"
+        },
+        "M60": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T17:00:00.000Z",
+          "close": 3621.28027,
+          "returnR": -0.2492,
+          "correct": false,
+          "mfeR": 1.1254,
+          "maeR": 0.3457,
+          "entryQuality": "POOR_ENTRY",
+          "decisionObservedAt": "2026-12-21T15:55:03.871Z"
+        }
+      }
     },
     {
       "id": "ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c:M15:1797867000000:SELL|TREND|NEW_YORK|LOW|BEAR",
@@ -42289,6 +42323,65 @@
       "structure": "BEAR",
       "entry": 3623.12907,
       "atr": 7.418490287250803,
+      "probability": 45.79,
+      "lowerBound": 41.26,
+      "upperBound": 50.39,
+      "trustState": "TRUSTED",
+      "modelHealth": 84.5,
+      "feedSource": "TWELVE_DATA",
+      "status": "COMPLETE",
+      "horizons": {
+        "M15": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T16:15:00.000Z",
+          "close": 3625.63325,
+          "returnR": -0.3376,
+          "correct": false,
+          "mfeR": 0,
+          "maeR": 1.1254,
+          "entryQuality": "POOR_ENTRY",
+          "decisionObservedAt": "2026-12-21T15:55:35.570Z"
+        },
+        "M30": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T16:30:00.000Z",
+          "close": 3625.64982,
+          "returnR": -0.3398,
+          "correct": false,
+          "mfeR": 0,
+          "maeR": 1.1254,
+          "entryQuality": "POOR_ENTRY",
+          "decisionObservedAt": "2026-12-21T15:55:35.570Z"
+        },
+        "M60": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T17:00:00.000Z",
+          "close": 3621.28027,
+          "returnR": 0.2492,
+          "correct": true,
+          "mfeR": 0.3457,
+          "maeR": 1.1254,
+          "entryQuality": "LATE_ENTRY",
+          "decisionObservedAt": "2026-12-21T15:55:35.570Z"
+        }
+      }
+    },
+    {
+      "id": "ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c:M15:1797893100000:SELL|TREND|NEW_YORK|LOW|BEAR",
+      "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c",
+      "modelEngine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
+      "modelFingerprint": "6c33f6194163dc3d2ec3ed8c",
+      "modelRole": "CHAMPION",
+      "createdAt": "2026-12-21T23:10:57.132Z",
+      "ts": 1797893100000,
+      "sourceFingerprint": "57d82e29",
+      "sourceTf": "M15",
+      "direction": "SELL",
+      "regime": "TREND",
+      "session": "NEW_YORK",
+      "structure": "BEAR",
+      "entry": 3618.73487,
+      "atr": 3.784989911891042,
       "probability": 45.79,
       "lowerBound": 41.26,
       "upperBound": 50.39,
@@ -125766,7 +125859,7 @@
       "createdAt": "2026-12-21T05:58:52.745Z",
       "ts": 1797831000000,
       "atr": 6.325720748301238,
-      "status": "WAIT_FILL",
+      "status": "EXPIRED",
       "filledAt": null,
       "filledTs": null,
       "horizons": {},
@@ -125794,13 +125887,54 @@
       "createdAt": "2026-12-21T15:55:03.876Z",
       "ts": 1797867000000,
       "atr": 7.418490287250803,
-      "status": "WAIT_FILL",
-      "filledAt": null,
-      "filledTs": null,
-      "horizons": {},
+      "status": "COMPLETE",
+      "filledAt": "2026-12-21T17:00:00.000Z",
+      "filledTs": 1797872400000,
+      "horizons": {
+        "M15": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T17:15:00.000Z",
+          "close": 3620.31158,
+          "returnR": -0.2798,
+          "correct": false,
+          "mfeR": 0.7142,
+          "maeR": 0.2987,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": false,
+          "tp1Hit": false,
+          "tp2Hit": false
+        },
+        "M30": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T17:30:00.000Z",
+          "close": 3624.24542,
+          "returnR": 0.2505,
+          "correct": true,
+          "mfeR": 0.7142,
+          "maeR": 0.3064,
+          "entryQuality": "GOOD_ENTRY",
+          "slHit": false,
+          "tp1Hit": false,
+          "tp2Hit": false
+        },
+        "M60": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T18:00:00.000Z",
+          "close": 3615.65084,
+          "returnR": -0.9081,
+          "correct": false,
+          "mfeR": 0.7142,
+          "maeR": 0.9867,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": true,
+          "tp1Hit": false,
+          "tp2Hit": false
+        }
+      },
       "maxWaitBars": 64,
       "feedSource": "TWELVE_DATA",
-      "observedAt": "2026-12-21T15:55:03.876Z"
+      "observedAt": "2026-12-21T15:55:03.876Z",
+      "fillIndex": 11487
     },
     {
       "type": "BUY STOP",
@@ -125878,46 +126012,143 @@
       "createdAt": "2026-12-21T15:55:35.574Z",
       "ts": 1797867000000,
       "atr": 7.418490287250803,
+      "status": "COMPLETE",
+      "filledAt": "2026-12-21T18:15:00.000Z",
+      "filledTs": 1797876900000,
+      "horizons": {
+        "M15": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T18:30:00.000Z",
+          "close": 3623.80323,
+          "returnR": -1.2575,
+          "correct": false,
+          "mfeR": 0.0844,
+          "maeR": 1.3078,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": true,
+          "tp1Hit": false,
+          "tp2Hit": false
+        },
+        "M30": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T18:45:00.000Z",
+          "close": 3619.66484,
+          "returnR": -0.6997,
+          "correct": false,
+          "mfeR": 0.0844,
+          "maeR": 1.5643,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": true,
+          "tp1Hit": false,
+          "tp2Hit": false
+        },
+        "M60": {
+          "resolved": true,
+          "resolvedAt": "2026-12-21T19:15:00.000Z",
+          "close": 3616.25106,
+          "returnR": -0.2395,
+          "correct": false,
+          "mfeR": 0.0844,
+          "maeR": 1.5643,
+          "entryQuality": "POOR_ENTRY",
+          "slHit": true,
+          "tp1Hit": false,
+          "tp2Hit": false
+        }
+      },
+      "maxWaitBars": 64,
+      "feedSource": "TWELVE_DATA",
+      "observedAt": "2026-12-21T15:55:35.574Z",
+      "fillIndex": 11492
+    },
+    {
+      "type": "SELL LIMIT",
+      "direction": "SELL",
+      "kind": "LIMIT",
+      "entry": 3619.6994712493083,
+      "entryLow": 3619.434521955476,
+      "entryHigh": 3619.9644205431405,
+      "sl": 3623.0302623717726,
+      "tp1": 3614.2036658972424,
+      "tp2": 3611.8721121115173,
+      "rr": 1.65,
+      "score": 77,
+      "anchor": "EMA21 RETEST",
+      "id": "PLAN:ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c:M15:1797893100000:SELL_LIMIT",
+      "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c",
+      "modelRole": "CHAMPION",
+      "sourceTf": "M15",
+      "createdAt": "2026-12-21T23:10:57.137Z",
+      "ts": 1797893100000,
+      "atr": 3.784989911891042,
       "status": "WAIT_FILL",
       "filledAt": null,
       "filledTs": null,
       "horizons": {},
       "maxWaitBars": 64,
       "feedSource": "TWELVE_DATA",
-      "observedAt": "2026-12-21T15:55:35.574Z"
+      "observedAt": "2026-12-21T23:10:57.137Z"
+    },
+    {
+      "type": "SELL STOP",
+      "direction": "SELL",
+      "kind": "STOP",
+      "entry": 3611.891970807049,
+      "entryLow": 3611.816271008811,
+      "entryHigh": 3611.967670605287,
+      "sl": 3614.9956625347995,
+      "tp1": 3607.236433215423,
+      "tp2": 3605.0638490059973,
+      "rr": 1.5,
+      "score": 73,
+      "anchor": "30-BAR BREAKDOWN",
+      "id": "PLAN:ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c:M15:1797893100000:SELL_STOP",
+      "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c",
+      "modelRole": "CHAMPION",
+      "sourceTf": "M15",
+      "createdAt": "2026-12-21T23:10:57.137Z",
+      "ts": 1797893100000,
+      "atr": 3.784989911891042,
+      "status": "WAIT_FILL",
+      "filledAt": null,
+      "filledTs": null,
+      "horizons": {},
+      "maxWaitBars": 64,
+      "feedSource": "TWELVE_DATA",
+      "observedAt": "2026-12-21T23:10:57.137Z"
     }
   ],
   "summary": {
-    "total": 718,
-    "completed": 716,
-    "pending": 2,
-    "verified30m": 695,
-    "trustedSignals": 344,
-    "falseSignals": 351,
-    "hitRate15": 48.87892376681614,
-    "hitRate30": 49.49640287769784,
-    "hitRate60": 49.421965317919074,
-    "avgR30": -0.002211223021582802,
-    "lastDecisionAt": "2026-12-21T15:55:35.570Z",
-    "updatedAt": "2026-12-21T15:55:35.578Z",
+    "total": 719,
+    "completed": 718,
+    "pending": 1,
+    "verified30m": 697,
+    "trustedSignals": 345,
+    "falseSignals": 352,
+    "hitRate15": 48.8822652757079,
+    "hitRate30": 49.49784791965567,
+    "hitRate60": 49.42363112391931,
+    "avgR30": -0.002204878048780555,
+    "lastDecisionAt": "2026-12-21T23:10:57.132Z",
+    "updatedAt": "2026-12-21T23:11:29.236Z",
     "entryQuality": {
-      "good": 171,
+      "good": 172,
       "late": 114,
-      "poor": 354,
+      "poor": 355,
       "neutral": 77,
-      "goodRate": 23.88268156424581,
-      "avgMfeR30": 1.4287333798882673,
-      "avgMaeR30": 1.37613002793296
+      "goodRate": 23.955431754874652,
+      "avgMfeR30": 1.4263210306406677,
+      "avgMaeR30": 1.3738642061281328
     },
     "sessionStats": {
       "NEW_YORK": {
-        "samples": 384,
-        "hitRate": 47.65625,
-        "falseSignals": 201,
-        "avgR": 0.06237343749999998,
-        "goodEntryRate": 23.697916666666668,
+        "samples": 385,
+        "hitRate": 47.532467532467535,
+        "falseSignals": 202,
+        "avgR": 0.06132883116883115,
+        "goodEntryRate": 23.636363636363637,
         "lateEntries": 65,
-        "poorEntries": 202
+        "poorEntries": 203
       },
       "ASIA": {
         "samples": 152,
@@ -125929,11 +126160,11 @@
         "poorEntries": 76
       },
       "LONDON": {
-        "samples": 145,
-        "hitRate": 50.3448275862069,
+        "samples": 146,
+        "hitRate": 50.68493150684932,
         "falseSignals": 72,
-        "avgR": -0.31286137931034474,
-        "goodEntryRate": 24.137931034482758,
+        "avgR": -0.3083910958904109,
+        "goodEntryRate": 24.65753424657534,
         "lateEntries": 26,
         "poorEntries": 72
       },
@@ -126669,33 +126900,42 @@
         "poorEntries": 0
       },
       "ONEMONTH-GOVERNED-CHALLENGER-V42:c03cc7c7f883deea951b8421": {
-        "samples": 2,
-        "hitRate": 50,
+        "samples": 3,
+        "hitRate": 66.66666666666667,
         "falseSignals": 1,
-        "avgR": 5.22805,
-        "goodEntryRate": 50,
+        "avgR": 3.5986333333333334,
+        "goodEntryRate": 66.66666666666667,
+        "lateEntries": 0,
+        "poorEntries": 1
+      },
+      "ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c": {
+        "samples": 1,
+        "hitRate": 0,
+        "falseSignals": 1,
+        "avgR": -0.3398,
+        "goodEntryRate": 0,
         "lateEntries": 0,
         "poorEntries": 1
       }
     }
   },
   "planSummary": {
-    "total": 1436,
-    "waiting": 5,
-    "filled": 1058,
-    "expired": 373,
-    "completed": 1058,
-    "fillRate": 73.67688022284122,
-    "hitRate30": 49.1609081934847,
-    "avgR30": -0.026701382033563887,
-    "goodEntryRate": 14.70878578479763,
+    "total": 1438,
+    "waiting": 4,
+    "filled": 1060,
+    "expired": 374,
+    "completed": 1060,
+    "fillRate": 73.7134909596662,
+    "hitRate30": 49.16256157635468,
+    "avgR30": -0.0270913300492613,
+    "goodEntryRate": 14.77832512315271,
     "byType": {
       "BUY LIMIT": {
-        "samples": 176,
-        "hitRate": 50.56818181818182,
+        "samples": 177,
+        "hitRate": 50.847457627118644,
         "falseSignals": 87,
-        "avgR": 0.5743289772727271,
-        "goodEntryRate": 20.454545454545453,
+        "avgR": 0.5724994350282485,
+        "goodEntryRate": 20.903954802259886,
         "lateEntries": 38,
         "poorEntries": 87
       },
@@ -126718,13 +126958,13 @@
         "poorEntries": 216
       },
       "SELL STOP": {
-        "samples": 293,
-        "hitRate": 43.34470989761092,
-        "falseSignals": 166,
-        "avgR": -0.5996767918088742,
-        "goodEntryRate": 3.7542662116040955,
+        "samples": 294,
+        "hitRate": 43.197278911564624,
+        "falseSignals": 167,
+        "avgR": -0.6000170068027216,
+        "goodEntryRate": 3.741496598639456,
         "lateEntries": 104,
-        "poorEntries": 166
+        "poorEntries": 167
       }
     }
   },
@@ -126733,18 +126973,18 @@
     "marketOpenRequired": true,
     "maxObservationAgeMin": 45,
     "recordingAllowed": true,
-    "observationAgeMs": 635567
+    "observationAgeMs": 689226
   },
   "currentFeed": "TWELVE_DATA",
   "feedPlanStats": {
     "TWELVE_DATA": {
-      "samples": 986,
-      "hitRate": 49.79716024340771,
-      "falseSignals": 495,
-      "avgR": -0.023874847870182746,
-      "goodEntryRate": 14.90872210953347,
+      "samples": 988,
+      "hitRate": 49.797570850202426,
+      "falseSignals": 496,
+      "avgR": -0.02428117408906902,
+      "goodEntryRate": 14.979757085020243,
       "lateEntries": 268,
-      "poorEntries": 495
+      "poorEntries": 496
     },
     "MT5_FALLBACK": {
       "samples": 14,
@@ -126778,40 +127018,70 @@
     "byType": {}
   },
   "deployedSummary": {
-    "total": 1,
-    "completed": 0,
+    "total": 2,
+    "completed": 1,
     "pending": 1,
-    "verified30m": 0,
+    "verified30m": 1,
     "trustedSignals": 0,
-    "falseSignals": 0,
-    "hitRate15": null,
-    "hitRate30": null,
-    "hitRate60": null,
-    "avgR30": null,
-    "lastDecisionAt": "2026-12-21T15:55:35.570Z",
-    "updatedAt": "2026-12-21T15:55:35.580Z",
+    "falseSignals": 1,
+    "hitRate15": 0,
+    "hitRate30": 0,
+    "hitRate60": 100,
+    "avgR30": -0.3398,
+    "lastDecisionAt": "2026-12-21T23:10:57.132Z",
+    "updatedAt": "2026-12-21T23:11:29.239Z",
     "entryQuality": {
       "good": 0,
       "late": 0,
-      "poor": 0,
+      "poor": 1,
       "neutral": 0,
-      "goodRate": null,
-      "avgMfeR30": null,
-      "avgMaeR30": null
+      "goodRate": 0,
+      "avgMfeR30": 0,
+      "avgMaeR30": 1.1254
     },
-    "sessionStats": {},
-    "modelStats": {}
+    "sessionStats": {
+      "NEW_YORK": {
+        "samples": 1,
+        "hitRate": 0,
+        "falseSignals": 1,
+        "avgR": -0.3398,
+        "goodEntryRate": 0,
+        "lateEntries": 0,
+        "poorEntries": 1
+      }
+    },
+    "modelStats": {
+      "ONEMONTH-GOVERNED-CHALLENGER-V42:6c33f6194163dc3d2ec3ed8c": {
+        "samples": 1,
+        "hitRate": 0,
+        "falseSignals": 1,
+        "avgR": -0.3398,
+        "goodEntryRate": 0,
+        "lateEntries": 0,
+        "poorEntries": 1
+      }
+    }
   },
   "deployedPlanSummary": {
-    "total": 2,
-    "waiting": 2,
-    "filled": 0,
+    "total": 4,
+    "waiting": 3,
+    "filled": 1,
     "expired": 0,
-    "completed": 0,
-    "fillRate": 0,
-    "hitRate30": null,
-    "avgR30": null,
-    "goodEntryRate": null,
-    "byType": {}
+    "completed": 1,
+    "fillRate": 25,
+    "hitRate30": 0,
+    "avgR30": -0.6997,
+    "goodEntryRate": 0,
+    "byType": {
+      "SELL STOP": {
+        "samples": 1,
+        "hitRate": 0,
+        "falseSignals": 1,
+        "avgR": -0.6997,
+        "goodEntryRate": 0,
+        "lateEntries": 0,
+        "poorEntries": 1
+      }
+    }
   }
 }
