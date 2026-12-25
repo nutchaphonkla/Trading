@@ -3,16 +3,6 @@
   "engine": "ONEMONTH-MODEL-GOVERNANCE-V42",
   "promotions": [
     {
-      "at": "2026-11-13T02:00:29.696Z",
-      "from": "ONEMONTH-GOVERNED-CHALLENGER-V42:05e72293c773fdc205d22f27",
-      "to": "ONEMONTH-GOVERNED-CHALLENGER-V42:47034cc7bacf21f5aea37656",
-      "sourceFingerprint": "47034cc7bacf21f5aea37656",
-      "dataWatermark": 1794535200000,
-      "candidateScore": 79.37,
-      "championScore": 78.65,
-      "reason": "Champion age >12h and challenger is non-inferior (79.4 vs 78.7)"
-    },
-    {
       "at": "2026-11-13T17:56:18.675Z",
       "from": "ONEMONTH-GOVERNED-CHALLENGER-V42:47034cc7bacf21f5aea37656",
       "to": "ONEMONTH-GOVERNED-CHALLENGER-V42:0c8ad7a6bfbecf349e127377",
@@ -501,6 +491,16 @@
       "candidateScore": 79.93,
       "championScore": 80.15,
       "reason": "Champion age >12h and challenger is non-inferior (79.9 vs 80.1)"
+    },
+    {
+      "at": "2026-12-25T17:53:29.584Z",
+      "from": "ONEMONTH-GOVERNED-CHALLENGER-V42:f368fdb0f8b1c7b23afd2e32",
+      "to": "ONEMONTH-GOVERNED-CHALLENGER-V42:59cdc4c096242a76da6c511b",
+      "sourceFingerprint": "59cdc4c096242a76da6c511b",
+      "dataWatermark": 1798221180000,
+      "candidateScore": 79.62,
+      "championScore": 79.93,
+      "reason": "Champion age >12h and challenger is non-inferior (79.6 vs 79.9)"
     }
   ],
   "rollbacks": [
@@ -1108,10 +1108,52 @@
   "schemaVersion": "KAGE_AI_V42",
   "expectedFeatureSchemaHash": "c3372751b985cd6c32d06e0f",
   "expectedLabelSchemaHash": "dd88c080f7855fdab25a56f0",
-  "updatedAt": "2026-12-25T10:54:56.419Z",
-  "action": "KEEP_CHAMPION",
-  "reason": "Champion remains stronger or challenger not proven",
+  "updatedAt": "2026-12-25T17:53:29.584Z",
+  "action": "PROMOTE_CHALLENGER",
+  "reason": "Champion age >12h and challenger is non-inferior (79.6 vs 79.9)",
   "champion": {
+    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:59cdc4c096242a76da6c511b",
+    "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
+    "sourceFingerprint": "59cdc4c096242a76da6c511b",
+    "dataWatermark": 1798221180000,
+    "generatedAt": "2026-12-25T17:53:28.995Z",
+    "trainedThrough": "2026-12-25T17:30:00.000Z",
+    "ready": true,
+    "status": "READY",
+    "schemaCompatible": true,
+    "compatibilityReasons": [],
+    "score": 79.62,
+    "health": 82.2,
+    "samples": 13340,
+    "brier": 0.2334,
+    "calibration": 4.03,
+    "coverage": 100,
+    "drift": 0.4,
+    "uncertainty": 14.26,
+    "guard": "TRUSTED"
+  },
+  "challenger": {
+    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:59cdc4c096242a76da6c511b",
+    "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
+    "sourceFingerprint": "59cdc4c096242a76da6c511b",
+    "dataWatermark": 1798221180000,
+    "generatedAt": "2026-12-25T17:53:28.995Z",
+    "trainedThrough": "2026-12-25T17:30:00.000Z",
+    "ready": true,
+    "status": "READY",
+    "schemaCompatible": true,
+    "compatibilityReasons": [],
+    "score": 79.62,
+    "health": 82.2,
+    "samples": 13340,
+    "brier": 0.2334,
+    "calibration": 4.03,
+    "coverage": 100,
+    "drift": 0.4,
+    "uncertainty": 14.26,
+    "guard": "TRUSTED"
+  },
+  "previous": {
     "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:f368fdb0f8b1c7b23afd2e32",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
     "sourceFingerprint": "f368fdb0f8b1c7b23afd2e32",
@@ -1132,48 +1174,6 @@
     "uncertainty": 13.79,
     "guard": "TRUSTED"
   },
-  "challenger": {
-    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:78747a679c22c581bb865381",
-    "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
-    "sourceFingerprint": "78747a679c22c581bb865381",
-    "dataWatermark": 1798196040000,
-    "generatedAt": "2026-12-25T10:54:56.155Z",
-    "trainedThrough": "2026-12-25T10:30:00.000Z",
-    "ready": true,
-    "status": "READY",
-    "schemaCompatible": true,
-    "compatibilityReasons": [],
-    "score": 78.1,
-    "health": 80.2,
-    "samples": 13312,
-    "brier": 0.2335,
-    "calibration": 3.96,
-    "coverage": 100,
-    "drift": 0.4,
-    "uncertainty": 20.27,
-    "guard": "TRUSTED"
-  },
-  "previous": {
-    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:13dbb8767c3fb0b3748e0af1",
-    "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
-    "sourceFingerprint": "13dbb8767c3fb0b3748e0af1",
-    "dataWatermark": 1798109100000,
-    "generatedAt": "2026-12-24T10:46:22.921Z",
-    "trainedThrough": "2026-12-24T10:30:00.000Z",
-    "ready": true,
-    "status": "READY",
-    "schemaCompatible": true,
-    "compatibilityReasons": [],
-    "score": 80.15,
-    "health": 82.8,
-    "samples": 13216,
-    "brier": 0.2334,
-    "calibration": 3.66,
-    "coverage": 100,
-    "drift": 0.5,
-    "uncertainty": 13.37,
-    "guard": "TRUSTED"
-  },
   "deployedJournal": {
     "samples": 0,
     "hitRate": null,
@@ -1182,14 +1182,14 @@
     "falseSignals": 0
   },
   "deployedPlanJournal": {
-    "samples": 3,
-    "hitRate": 66.66666666666667,
-    "avgR": 0.11779999999999997,
-    "goodEntryRate": 33.333333333333336,
-    "fillCount": 3
+    "samples": 0,
+    "hitRate": null,
+    "avgR": null,
+    "goodEntryRate": null,
+    "fillCount": 0
   },
   "decision": {
-    "promoted": false,
+    "promoted": true,
     "rolledBack": false,
     "candidateQualified": true,
     "candidateCompatibility": {
@@ -1198,7 +1198,7 @@
     },
     "championDeployable": true,
     "materiallyBetter": false,
-    "freshNonInferior": false,
+    "freshNonInferior": true,
     "schemaMigration": false,
     "sourceMigration": false,
     "identicalEvidence": false
