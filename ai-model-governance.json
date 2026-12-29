@@ -1108,9 +1108,9 @@
   "schemaVersion": "KAGE_AI_V42",
   "expectedFeatureSchemaHash": "c3372751b985cd6c32d06e0f",
   "expectedLabelSchemaHash": "dd88c080f7855fdab25a56f0",
-  "updatedAt": "2026-12-28T20:58:11.367Z",
-  "action": "PROMOTE_CHALLENGER",
-  "reason": "Champion age >12h and challenger is non-inferior (81.3 vs 79.9)",
+  "updatedAt": "2026-12-29T03:49:45.292Z",
+  "action": "KEEP_CHAMPION",
+  "reason": "Champion remains stronger or challenger not proven",
   "champion": {
     "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:f9650759f0cbdc09fee2be7e",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
@@ -1133,24 +1133,24 @@
     "guard": "TRUSTED"
   },
   "challenger": {
-    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:f9650759f0cbdc09fee2be7e",
+    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:bec264e2e6f0113105254309",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
-    "sourceFingerprint": "f9650759f0cbdc09fee2be7e",
-    "dataWatermark": 1798491420000,
-    "generatedAt": "2026-12-28T20:58:11.128Z",
-    "trainedThrough": "2026-12-28T20:30:00.000Z",
+    "sourceFingerprint": "bec264e2e6f0113105254309",
+    "dataWatermark": 1798516140000,
+    "generatedAt": "2026-12-29T03:49:45.059Z",
+    "trainedThrough": "2026-12-29T03:30:00.000Z",
     "ready": true,
     "status": "READY",
     "schemaCompatible": true,
     "compatibilityReasons": [],
-    "score": 81.26,
-    "health": 84.3,
-    "samples": 13640,
+    "score": 79.69,
+    "health": 82.2,
+    "samples": 13668,
     "brier": 0.2342,
-    "calibration": 3.66,
+    "calibration": 3.65,
     "coverage": 100,
     "drift": 0.4,
-    "uncertainty": 9.14,
+    "uncertainty": 15.04,
     "guard": "TRUSTED"
   },
   "previous": {
@@ -1182,14 +1182,14 @@
     "falseSignals": 0
   },
   "deployedPlanJournal": {
-    "samples": 0,
-    "hitRate": null,
-    "avgR": null,
-    "goodEntryRate": null,
-    "fillCount": 0
+    "samples": 1,
+    "hitRate": 100,
+    "avgR": 0.1213,
+    "goodEntryRate": 0,
+    "fillCount": 1
   },
   "decision": {
-    "promoted": true,
+    "promoted": false,
     "rolledBack": false,
     "candidateQualified": true,
     "candidateCompatibility": {
@@ -1198,7 +1198,7 @@
     },
     "championDeployable": true,
     "materiallyBetter": false,
-    "freshNonInferior": true,
+    "freshNonInferior": false,
     "schemaMigration": false,
     "sourceMigration": false,
     "identicalEvidence": false
