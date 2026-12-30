@@ -1108,9 +1108,9 @@
   "schemaVersion": "KAGE_AI_V42",
   "expectedFeatureSchemaHash": "c3372751b985cd6c32d06e0f",
   "expectedLabelSchemaHash": "dd88c080f7855fdab25a56f0",
-  "updatedAt": "2026-12-29T20:54:20.590Z",
-  "action": "PROMOTE_CHALLENGER",
-  "reason": "Champion age >12h and challenger is non-inferior (81.6 vs 81.3)",
+  "updatedAt": "2026-12-30T02:00:59.649Z",
+  "action": "KEEP_CHAMPION",
+  "reason": "Champion remains stronger or challenger not proven",
   "champion": {
     "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:7ca5a0f05f9ad957ec127bb7",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
@@ -1133,24 +1133,24 @@
     "guard": "TRUSTED"
   },
   "challenger": {
-    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:7ca5a0f05f9ad957ec127bb7",
+    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:e556476d9d02271bf7098f54",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
-    "sourceFingerprint": "7ca5a0f05f9ad957ec127bb7",
-    "dataWatermark": 1798577580000,
-    "generatedAt": "2026-12-29T20:54:20.359Z",
-    "trainedThrough": "2026-12-29T20:30:00.000Z",
+    "sourceFingerprint": "e556476d9d02271bf7098f54",
+    "dataWatermark": 1798596000000,
+    "generatedAt": "2026-12-30T02:00:59.439Z",
+    "trainedThrough": "2026-12-30T01:45:00.000Z",
     "ready": true,
     "status": "READY",
     "schemaCompatible": true,
     "compatibilityReasons": [],
-    "score": 81.6,
-    "health": 84.8,
-    "samples": 13736,
-    "brier": 0.2345,
-    "calibration": 3.5,
+    "score": 79.16,
+    "health": 81.6,
+    "samples": 13757,
+    "brier": 0.2346,
+    "calibration": 3.75,
     "coverage": 100,
     "drift": 0.1,
-    "uncertainty": 8.76,
+    "uncertainty": 17.05,
     "guard": "TRUSTED"
   },
   "previous": {
@@ -1175,21 +1175,21 @@
     "guard": "TRUSTED"
   },
   "deployedJournal": {
-    "samples": 0,
-    "hitRate": null,
-    "avgR": null,
-    "goodEntryRate": null,
+    "samples": 1,
+    "hitRate": 100,
+    "avgR": 0.4378,
+    "goodEntryRate": 100,
     "falseSignals": 0
   },
   "deployedPlanJournal": {
-    "samples": 0,
-    "hitRate": null,
-    "avgR": null,
-    "goodEntryRate": null,
-    "fillCount": 0
+    "samples": 1,
+    "hitRate": 0,
+    "avgR": -2.5449,
+    "goodEntryRate": 0,
+    "fillCount": 1
   },
   "decision": {
-    "promoted": true,
+    "promoted": false,
     "rolledBack": false,
     "candidateQualified": true,
     "candidateCompatibility": {
@@ -1198,7 +1198,7 @@
     },
     "championDeployable": true,
     "materiallyBetter": false,
-    "freshNonInferior": true,
+    "freshNonInferior": false,
     "schemaMigration": false,
     "sourceMigration": false,
     "identicalEvidence": false
