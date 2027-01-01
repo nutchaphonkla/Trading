@@ -1108,9 +1108,9 @@
   "schemaVersion": "KAGE_AI_V42",
   "expectedFeatureSchemaHash": "c3372751b985cd6c32d06e0f",
   "expectedLabelSchemaHash": "dd88c080f7855fdab25a56f0",
-  "updatedAt": "2027-01-01T11:34:04.483Z",
-  "action": "PROMOTE_CHALLENGER",
-  "reason": "Champion age >12h and challenger is non-inferior (79.9 vs 81.0)",
+  "updatedAt": "2027-01-01T20:12:53.207Z",
+  "action": "KEEP_CHAMPION",
+  "reason": "Champion remains stronger or challenger not proven",
   "champion": {
     "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:112005fe7b326e99b9aaad35",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
@@ -1133,25 +1133,25 @@
     "guard": "TRUSTED"
   },
   "challenger": {
-    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:112005fe7b326e99b9aaad35",
+    "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:bef681edf225e57cc8faebff",
     "engine": "ONEMONTH-GOVERNED-CHALLENGER-V42",
-    "sourceFingerprint": "112005fe7b326e99b9aaad35",
-    "dataWatermark": 1798803180000,
-    "generatedAt": "2027-01-01T11:34:04.151Z",
-    "trainedThrough": "2027-01-01T11:15:00.000Z",
-    "ready": true,
-    "status": "READY",
+    "sourceFingerprint": "bef681edf225e57cc8faebff",
+    "dataWatermark": 1798834320000,
+    "generatedAt": "2027-01-01T20:12:52.988Z",
+    "trainedThrough": "2027-01-01T19:45:00.000Z",
+    "ready": false,
+    "status": "QUARANTINED",
     "schemaCompatible": true,
     "compatibilityReasons": [],
-    "score": 79.92,
-    "health": 82.5,
-    "samples": 13986,
-    "brier": 0.2339,
-    "calibration": 3.67,
+    "score": 0,
+    "health": 71,
+    "samples": 14020,
+    "brier": 0.234,
+    "calibration": 3.73,
     "coverage": 100,
-    "drift": 0.9,
-    "uncertainty": 13.62,
-    "guard": "TRUSTED"
+    "drift": 1.1,
+    "uncertainty": 45.52,
+    "guard": "QUARANTINED"
   },
   "previous": {
     "modelId": "ONEMONTH-GOVERNED-CHALLENGER-V42:cfd4e890004cd1de0fc9e10a",
@@ -1182,23 +1182,23 @@
     "falseSignals": 0
   },
   "deployedPlanJournal": {
-    "samples": 0,
-    "hitRate": null,
-    "avgR": null,
-    "goodEntryRate": null,
-    "fillCount": 0
+    "samples": 2,
+    "hitRate": 50,
+    "avgR": -2.0495,
+    "goodEntryRate": 0,
+    "fillCount": 2
   },
   "decision": {
-    "promoted": true,
+    "promoted": false,
     "rolledBack": false,
-    "candidateQualified": true,
+    "candidateQualified": false,
     "candidateCompatibility": {
       "ok": true,
       "reasons": []
     },
     "championDeployable": true,
     "materiallyBetter": false,
-    "freshNonInferior": true,
+    "freshNonInferior": false,
     "schemaMigration": false,
     "sourceMigration": false,
     "identicalEvidence": false
